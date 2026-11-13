@@ -1,0 +1,17 @@
+# Kör lint och tester vid varje push och pull request.
+# Tester märkta llm körs inte här, eftersom CI inte har någon modell eller nyckel.
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - run: uv sync
+      - run: uv run ruff check .
+      - run: uv run pytest

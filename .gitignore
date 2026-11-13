@@ -1,0 +1,32 @@
+# Hemligheter: API-nycklar får aldrig hamna i git
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtuell miljö (uv skapar .venv)
+.venv/
+
+# Verktygscacher
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Editorer och operativsystem
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Lokala data, t.ex. vektordatabaser och loggar från labbarna
+data/local/
+*.log
