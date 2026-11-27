@@ -13,7 +13,7 @@ GitHub CLI och Ollama med en nedladdad modell).
    på GitHub och välj **Private**, eller kör:
 
    ```bash
-   gh repo create applicerad-ai-labbar --private --template <kursens-mallrepo> --clone
+   gh repo create applicerad-ai-labbar --private --template https://github.com/sebastianmentor/PVSPYH25P_AppliceradAI_repo-mall --clone
    cd applicerad-ai-labbar
    ```
 
